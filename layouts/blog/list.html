@@ -1,0 +1,53 @@
+{{define "main"}}
+<!-- about herosection -->
+{{ with .Params.bloghero}}
+<section class="about-hero flex-col imgadjuster" style="background-image: linear-gradient(rgba(91, 91, 91, 0.468),rgba(205, 198, 198, 0.282)), url('{{.bgimg|relURL}}');">
+    <h1 class="h1heading" >{{.title}}</h1>
+    <p>{{.label}}</p>
+    </section>
+{{end}}
+
+
+<section class="flex-row" id="bloglistcontainer">
+    <section class="flex-col" id="postviewer">
+            
+            {{$latest := (sort .RegularPages "Date" "desc")}}
+            {{range $latest}}
+            
+            <div class="flex-column" style="padding: 2rem;">
+                
+                    <img src="{{.Params.image|relURL}}" alt="" style="width: 100%;">
+                    <h1 >{{.Title}}</h1>
+                    <p> <span>{{.Date.Format "Jan 2,2006"}}</span> <span>Poster by {{ delimit .Params.author ' ' }}</span></p>
+                    <p>{{.Summary | truncate 100}}</p>
+                    <a href="{{ .RelPermalink }}">Readmore</a>
+                </div>
+            {{end}} 
+    </section>
+    <div class="flex-col" id="latestpostcontainer">
+     <div class="flex-col" >
+        <h1>Latest post</h1>
+        <hr>
+        {{$latest := first 3 (sort .Site.RegularPages "Date" "desc" )}}
+         {{range $latest}}
+         <div class="latespostitem flex-row">
+            
+            <div class="latestpostimg imgadjuster" style="background-image: url('{{.Params.image | relURL}}'); width: 300px;">
+
+            </div>
+            <div class="latestpostcontent flex-col">
+                <a href="{{.RelPermalink}}" style="text-decoration: none; color:black">
+                <h3>{{.Title}}</h3>
+            {{.Summary | first 100}} </a>
+            </div>
+         </div>
+         {{end}}
+        
+    </div>
+    </div>
+    
+
+   
+</section>
+
+{{end}}

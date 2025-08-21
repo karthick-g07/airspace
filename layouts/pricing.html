@@ -1,0 +1,22 @@
+{{define "main"}}
+{{ with .Params.pricinghero}}
+<section class="about-hero flex-col imgadjuster" style="background-image: linear-gradient(rgba(91, 91, 91, 0.468),rgba(205, 198, 198, 0.282)), url('{{.bgimg|relURL}}');">
+    <h1 class="h1heading" >{{.title}}</h1>
+    <p>{{.label}}</p>
+{{end}}
+</section>
+<section class="flex-row" style="gap:20px; justify-content: center; margin: 2rem;">
+    {{range .Params.bannercards}}
+    <div style="width: 30%; box-shadow: 1px 1px  1px 5px rgb(212, 209, 209); height: 500px; padding: 2rem; text-align: center; line-height: 3rem;">
+
+        <h1>{{.title}}</h1>
+        <h1 class="h1heading">{{.rate}}</h1>
+        <h3>{{.content}}</h3>
+        {{range .features}}
+        <p>{{.}}</p>
+        {{end}}
+    </div>
+    {{end}}
+
+</section>
+{{end}}

@@ -1,0 +1,60 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+
+[params.variables]
+primarycolor="#cd0707ff"
+
+[taxonomies]
+  category = "categories"
+
+
+[menu]
+    [[menu.main]]
+        name="Home"
+        pageRef="/"
+        weight=1
+    [[menu.main]]
+        name="About"
+        pageRef="/about"
+    [[menu.main]]
+        name="Project"
+        pageRef="/project/"
+    [[menu.main]]
+        name="Blog"
+        pageRef="/blog/"
+    [[menu.main]]
+        name="More"
+        hasChildren= true
+        [[menu.main]]
+            name="Services"
+            pageRef="/service/"
+            parent="More"
+        [[menu.main]]
+            name="Pricing"
+            pageRef="/pricing/"
+            parent="More"
+        [[menu.main]]
+            name="FAQS"
+            pageRef="/faq/"
+            parent="More"
+    [[menu.footer]]
+        name="contact"
+        pageRef="/contact/"
+        [[menu.main]]
+        name="Home"
+        pageRef="/"
+        weight=1
+    [[menu.footer]]
+        name="About"
+        pageRef="/about/"
+    [[menu.footer]]
+        name="Project"
+        pageRef="/project/"
+    [[menu.footer]]
+        name="Blog"
+        pageRef="/blog/"
+    [[menu.footer]]
+        name="contact"
+        pageRef="/contact/"
+

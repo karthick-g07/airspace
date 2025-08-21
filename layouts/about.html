@@ -1,0 +1,49 @@
+{{define "main"}}
+<!-- about herosection -->
+{{ with .Params.abouthero}}
+<section class="about-hero flex-col imgadjuster" style="background-image: linear-gradient(rgba(91, 91, 91, 0.468),rgba(205, 198, 198, 0.282)), url('{{.bgimg|relURL}}');">
+    <h1 class="h1heading" >{{.title}}</h1>
+    <p>{{.label}}</p>
+{{end}}
+</section>
+<!-- 
+about banner section -->
+
+{{with .Params.aboutbanner}}
+<section class="about-banner flex-row">
+    <div style="background-image:url('{{.bgimg|relURL}}');" class="about-banner-img imgadjuster"></div>
+    <div class="about-banner-content flex-col">
+        <h2 class="h1heading">{{.title}}</h2>
+        <p>{{.content | safeHTML}}</p>
+        {{ with .button}}
+        {{ if .enable }}
+        <a href="{{.link | relURL}}" class="abutton">{{ .label }}</a>
+        {{ end }}
+        {{ end }}
+    </div>
+</section>
+{{end}}
+<!-- testimonials -->
+{{ with .Site.GetPage "custom/testimonials"}}
+<div class="flex-row" style="align-items: center; justify-content: center; gap:20px">
+{{ range .Params.features}}
+{{ $option:= .}}
+<p>{{ index $.Params $option "content" | htmlEscape }}</p>
+ <button  style="border: none; outline: none;  color:black;  margin: 2rem; padding: 20px;font-size: 1.2rem;" 
+ 
+ onclick="contenttoggler('{{$option}}')">{{ . }}</button>
+{{end}}
+</div>
+<div class="tetimonialbox flex-col" style="margin:auto">
+    {{range .Params.allfeatures}}
+    {{ if eq .title "Vision"}}
+    <p id="{{.title}}" class="abactivate">{{.content}}</p>
+    {{else}}
+    <p id="{{.title}}" class="abdeactivate">{{.content}}</p>
+    {{end}}
+    {{end}}
+    {{end}}
+</div>
+
+
+{{end}}

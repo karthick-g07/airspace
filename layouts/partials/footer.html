@@ -1,0 +1,9 @@
+<footer class="flex-row footer-menu">
+
+    <ul class="flex-row">
+        {{range .Site.Menus.footer}}
+        <li>
+            <a href="{{.URL|relURL}}" style="text-decoration: none; color:black ;">{{.Name}}</a></li>
+        {{end}}
+    </ul>
+</footer>

@@ -1,0 +1,22 @@
+{{ define "main" }}
+
+<div class="flex-row " style="gap:20px; width: 80%; margin:0 0 0 10%; text-decoration: none;">
+
+{{range .Ancestors.Reverse}}
+<a href="{{.RelPermalink}}" style="text-decoration: none; color:black;">{{.LinkTitle}}
+  <span style="font-size: 20px; font-weight: 900;">></span>
+</a>
+
+{{end}}
+
+</div>
+
+  <div>
+    <img src="{{.Params.image | relURL}}" alt="" style="width: 80%; margin:0 0 0 10%">
+
+    <div style="width: 60%; margin: 0 0 0 20%; line-height: 1.5;">
+    {{.Content}}
+    </div>
+      
+  </div>
+{{ end }}

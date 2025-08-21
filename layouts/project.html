@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div style="width: 100%; height:fit-content;justify-content: center; align-items: center; padding: 1rem;" class="flex-row">
+{{range .Params.buttonlist}}
+<button style="height: 100%; padding: 1rem; outline: none; border: none; margin: 1rem; "  id="{{. | urlize}}">{{.}}</button>
+{{end}}
+</div>
+<section  style="width: 100%; height: fit-content; justify-content: center; align-items: center;"  class="flex-row" id="projectimagecontainer">
+    {{range .Params.imagelist}} 
+        <div style="width: 200px; height: 200px;
+            background-image: url('{{.bgimg|relURL}}');
+        " class="imgadjuster" id="allimagecontainer11" >
+
+        </div>
+    {{end}}
+</section>
+{{end}}

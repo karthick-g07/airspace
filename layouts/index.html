@@ -1,0 +1,71 @@
+{{ define "main" }}
+<!-- banner  -->
+{{ with .Params.banner}}
+    <section style="background-image: url('{{ .bgimg | relURL }}'); " id="banner" class="flex-col imgadjuster">
+        <h2>{{.title | safeHTML}}</h2>
+        <p>{{.content}}</p>
+        {{ with .button}}
+        {{ if .enable }}
+        <a href="{{.link | relURL}}" class="abutton">{{ .label}}</a>
+        {{ end }}
+        {{ end }}
+    
+    </section>
+{{end}}
+<!-- about -->
+{{ with .Params.about}}
+    <section id="aboutus">
+       <div class="content-container">
+       <h1 class="h1heading" > {{.title}}</h1>
+       <p >{{.content | safeHTML}}</p>
+       </div>
+       <div class="img-container imgadjuster" style="background-image: url('{{ .bgimg | relURL }}');"></div>
+    </section>
+{{end}}
+<!-- who we are -->
+{{with .Params.whoweare}}
+
+<section class="whoweare" style="background-image: url('{{.bgimg | relURL}}');">
+
+    <div>
+        <h1 class="h1heading">{{.title}}</h1>
+        <p>{{.content | safeHTML}}</p>
+        {{with .button}}
+        {{if .enable}}
+        <a href="{{.link}}" class="abutton">{{.label}}</a>
+        {{end}}
+        {{end}}
+    </div>
+</section>
+{{end}}
+
+<!-- our services -->
+ <section class="servicescontainer">
+    {{ with .Params.ourservices }}
+    <h1 class="h1heading">{{.title}}</h1>
+    <p>{{.content}}</p>
+
+    <div class="services-first">
+        {{range first 4 .ourserviceitems}}
+        <div class="services-item  flex-col">
+            <h2>{{.title}}</h2>
+            <p>{{.content}}</p>
+        </div>
+        {{end}}
+
+    </div>
+    <div class="services-first">
+        {{range first 4 (after 4 .ourserviceitems)}}
+        <div class="services-item">
+            <h2>{{.title}}</h2>
+            <p>{{.content}}</p>
+        </div>
+        {{end}}
+
+    </div>
+    {{end}}
+ </section>
+<!-- call to action -->
+
+
+{{end}}

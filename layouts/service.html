@@ -1,0 +1,25 @@
+{{define "main"}}
+
+{{ with .Params.servicehero}}
+<section class="about-hero flex-col imgadjuster" style="background-image: linear-gradient(rgba(91, 91, 91, 0.468),rgba(205, 198, 198, 0.282)), url('{{.bgimg|relURL}}');">
+    <h1 class="h1heading" >{{.title}}</h1>
+    <p>{{.label}}</p>
+{{end}}
+</section>
+
+
+<section style="width: 100%; height: fit-content; padding: 2rem ;" class="flex-row">
+    <div class="flex-col" style="padding: 2rem; width: 60%;  padding: 0 0 0 4rem;">
+        {{with .Params.servicefeature.leftcontent}}
+        <h1 class="h1heading">{{.title}}</h1>
+        <p style="line-height:1.7;">{{.content}}</p>
+              {{end}}
+    </div>
+    {{with .Params.servicefeature.rightcontent}}
+    <div  class="imgadjuster" style="width:60%; height: auto; background-image:url('{{.bgimg| relURL}}'); background-size: contain;">
+
+    </div>
+{{end}}
+</section>
+
+{{end}}

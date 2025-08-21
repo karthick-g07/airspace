@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    
+    <link rel="stylesheet" href="/css/style.min.css">
+   <script src="/js/dropdowntoggler.js"></script>
+</head>
+<body>
+    <header class="flex-row" style="position: sticky; width: 100%; z-index: 10; top:0;">
+    <span>AIRSPACE</span>
+    <nav>
+        <ul class="main-menu">
+            
+
+            
+            <li>
+                <a href="/">Home</a>
+            </li>
+            
+            
+
+            
+            <li>
+                <a href="/about/">About</a>
+            </li>
+            
+            
+
+            
+            <li>
+                <a href="/blog/">Blog</a>
+            </li>
+            
+            
+
+            
+            <li class="has-children">
+                <a  href="javascript:void(0);" onclick="dropdowntoggler(event)">More</a>
+                <ul class="sub-menu">
+                    
+                    <li>
+                        <a href="/faq/">FAQS</a>
+                    </li>
+                    
+                    <li>
+                        <a href="/pricing/">Pricing</a>
+                    </li>
+                    
+                    <li>
+                        <a href="/service/">Services</a>
+                    </li>
+                    
+                </ul>
+            </li>
+
+            
+            
+
+            
+            <li>
+                <a href="/project/">Project</a>
+            </li>
+            
+            
+        </ul>
+        <div id="hamburger" onclick="toggleMobileMenu(event)">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+
+</header>
+
+    <main>
+        
+
+
+<section class="about-hero flex-col imgadjuster" style="background-image: linear-gradient(rgba(91, 91, 91, 0.468),rgba(205, 198, 198, 0.282)), url('/images/home/feature-bg.jpg');">
+    <h1 class="h1heading" >About Our Company</h1>
+    <p>this is meta description</p>
+
+</section>
+
+
+
+<section class="about-banner flex-row">
+    <div style="background-image:url('/images/about/about.jpg');" class="about-banner-img imgadjuster"></div>
+    <div class="about-banner-content flex-col">
+        <h2 class="h1heading">We strive to be the best and make awesome work.</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eius enim, accusantium repellat ex autem numquam iure officiis facere vitae itaque. </br>
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nam qui vel cupiditate exercitationem, ea fuga est velit nulla culpa modi quis iste tempora non, suscipit repellendus labore voluptatem dicta amet? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Provident, neque!</p>
+        
+        
+        <a href="/" class="abutton">Download your Company Profile</a>
+        
+        
+    </div>
+</section>
+
+
+
+<div class="flex-row" style="align-items: center; justify-content: center; gap:20px">
+
+
+<p></p>
+ <button  style="border: none; outline: none;  color:black;  margin: 2rem; padding: 20px;font-size: 1.2rem;" 
+ 
+ onclick="contenttoggler('Vision')">Vision</button>
+
+
+<p></p>
+ <button  style="border: none; outline: none;  color:black;  margin: 2rem; padding: 20px;font-size: 1.2rem;" 
+ 
+ onclick="contenttoggler('Mission')">Mission</button>
+
+
+<p></p>
+ <button  style="border: none; outline: none;  color:black;  margin: 2rem; padding: 20px;font-size: 1.2rem;" 
+ 
+ onclick="contenttoggler('Apporach')">Apporach</button>
+
+</div>
+<div class="tetimonialbox flex-col" style="margin:auto">
+    
+    
+    <p id="Vision" class="abactivate"> vision Lorem ipsum dolor sit amet, consectetur adipisicing elit. Inventore nobis ducimus facere repellat harum, eius cupiditate, aliquam aut deserunt. Nemo illo ex impedit autem quod nobis architecto, velit quasi, aut voluptas porro natus. Fuga magnam perspiciatis fugit, placeat possimus officia non ducimus voluptatum aspernatur ad quidem neque accusantium repudiandae cupiditate nobis corporis, cum facere iusto, modi cumque consectetur saepe. Officia, molestiae tempore! Consequatur ipsa consequuntur saepe suscipit vero laudantium, mollitia, quaerat soluta nihil non tempore, quos dignissimos quasi ab officiis illum numquam quibusdam ducimus, veritatis ad. Quia, aliquid. Quaerat quos ducimus ipsam amet minus temporibus eos sequi alias hic nemo.</p>
+    
+    
+    
+    <p id="Mission" class="abdeactivate">Mission ipsum dolor sit amet, consectetur adipisicing elit. Inventore nobis ducimus facere repellat harum, eius cupiditate, aliquam aut deserunt. Nemo illo ex impedit autem quod nobis architecto, velit quasi, aut voluptas porro natus. Fuga magnam perspiciatis fugit, placeat possimus officia non ducimus voluptatum aspernatur ad quidem neque accusantium repudiandae cupiditate nobis corporis, cum facere iusto, modi cumque consectetur saepe. Officia, molestiae tempore! Consequatur ipsa consequuntur saepe suscipit vero laudantium, mollitia, quaerat soluta nihil non tempore, quos dignissimos quasi ab officiis illum numquam quibusdam ducimus, veritatis ad. Quia, aliquid. Quaerat quos ducimus ipsam amet minus temporibus eos sequi alias hic nemo.</p>
+    
+    
+    
+    <p id="Apporach" class="abdeactivate">Apprach ipsum dolor sit amet, consectetur adipisicing elit. Inventore nobis ducimus facere repellat harum, eius cupiditate, aliquam aut deserunt. Nemo illo ex impedit autem quod nobis architecto, velit quasi, aut voluptas porro natus. Fuga magnam perspiciatis fugit, placeat possimus officia non ducimus voluptatum aspernatur ad quidem neque accusantium repudiandae cupiditate nobis corporis, cum facere iusto, modi cumque consectetur saepe. Officia, molestiae tempore! Consequatur ipsa consequuntur saepe suscipit vero laudantium, mollitia, quaerat soluta nihil non tempore, quos dignissimos quasi ab officiis illum numquam quibusdam ducimus, veritatis ad. Quia, aliquid. Quaerat quos ducimus ipsam amet minus temporibus eos sequi alias hic nemo.</p>
+    
+    
+    
+</div>
+
+
+
+    </main>
+   
+   
+
+<section class="calltoactioncontainer  flex-col imgadjuster" style="background-image: linear-gradient(rgb(183, 182, 182),rgba(202, 197, 197, 0.278)), url('/images/home/call-to-action-bg.jpg');">
+    <h1 class="h1heading">We design delightful digital experiences.</h1>
+    <p>Read more about what we do and our philosophy of design. Judge for yourself The work and results we’ve achieved for other clients, and meet our highly experienced Team who just love to design.</p>
+    
+    
+    <a href="/contact" class="abutton">TELL US YOUR STORY</a>
+    
+    
+</section>
+
+ 
+    <footer class="flex-row footer-menu">
+
+    <ul class="flex-row">
+        
+        <li>
+            <a href="/about/" style="text-decoration: none; color:black ;">About</a></li>
+        
+        <li>
+            <a href="/blog/" style="text-decoration: none; color:black ;">Blog</a></li>
+        
+        <li>
+            <a href="/" style="text-decoration: none; color:black ;">contact</a></li>
+        
+        <li>
+            <a href="/project/" style="text-decoration: none; color:black ;">Project</a></li>
+        
+    </ul>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<header class="flex-row" style="position: sticky; width: 100%; z-index: 10; top:0;">
+    <span>AIRSPACE</span>
+    <nav>
+        <ul class="main-menu">
+            {{ range .Site.Menus.main }}
+
+            {{ if .HasChildren }}
+            <li class="has-children">
+                <a  href="javascript:void(0);" onclick="dropdowntoggler(event)">{{ .Name }}</a>
+                <ul class="sub-menu">
+                    {{range .Children}}
+                    <li>
+                        <a href="{{.URL}}">{{.Name}}</a>
+                    </li>
+                    {{end}}
+                </ul>
+            </li>
+
+            {{else}}
+            <li>
+                <a href="{{.URL}}">{{.Name}}</a>
+            </li>
+            {{end}}
+            {{ end }}
+        </ul>
+        <div id="hamburger" onclick="toggleMobileMenu(event)">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+
+</header>

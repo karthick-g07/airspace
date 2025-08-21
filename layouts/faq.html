@@ -1,0 +1,24 @@
+{{define "main"}}
+{{ with .Params.faq}}
+<section class="about-hero flex-col imgadjuster" style="background-image: linear-gradient(rgba(91, 91, 91, 0.468),rgba(205, 198, 198, 0.282)), url('{{.bgimg|relURL}}');">
+    <h1 class="h1heading" >{{.title}}</h1>
+    <p>{{.label}}</p>
+{{end}}
+</section>
+
+<section class="flex-row" id="bloglistcontainer">
+   
+    <div class="flex-col" style="width: 20%; padding-top:40px; height: 500px; position: sticky; top:4rem; z-index: 1;">
+        {{with .Params.Frequently_Asked_Questions}}
+            <h1>{{.title}}</h1>
+            <p>{{.label}}</p>
+            {{range $i,$e :=.links}}
+            <a href="#{{ printf "%d-%s" (add $i 1) $e.title |urlize}}">{{$e.title}}</a>
+            {{end}}
+        {{end}}
+    </div>
+     <section class="flex-col"  style="height: fit-content; width: 40%; line-height: 2rem; padding-top:40px;">
+            {{.Content}} 
+    </section>
+</section>
+{{end}}

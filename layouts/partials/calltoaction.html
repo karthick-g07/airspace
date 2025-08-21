@@ -1,0 +1,13 @@
+{{with .}}
+{{ with .Params.tellyourstory}}
+<section class="calltoactioncontainer  flex-col imgadjuster" style="background-image: linear-gradient(rgb(183, 182, 182),rgba(202, 197, 197, 0.278)), url('{{ .bgimg | relURL}}');">
+    <h1 class="h1heading">{{.title}}</h1>
+    <p>{{.content}}</p>
+    {{with .button}}
+    {{if .enable}}
+    <a href="{{.link | relURL}}" class="abutton">{{.label | markdownify}}</a>
+    {{end}}
+    {{end}}
+</section>
+{{end}}
+{{end}} 
